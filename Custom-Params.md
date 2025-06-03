@@ -79,7 +79,7 @@ public static class NecrootmancyState
     }
 ```
 
-- Finally, we need to create our upgrade and put it into the game. This can be done by creating an Upgrade object and calling the "AddCustomParam" and "AddToLootPool" methods on it. This should be done within the plugin class. It should look something like this:
+- Finally, we need to create our upgrade and put it into the game. This can be done by creating an Upgrade object and calling the "AddCustomParam" and "AddToLootPool" methods on it. This should be done within a function inside the Plugin class which is called in the Plugin's "Awake" method or should be created directly within the Plugin's "Awake" method. It should look something like this:
 ```C#
 private void RegisterUpgrade()
         {
