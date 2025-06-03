@@ -43,6 +43,7 @@ This is a mod/library that includes a custom "Upgrade" class that you can use in
 
 ### public void ToggleDebug()
 **""" Enables the custom item being added to the time capsule. For debugging purposes """**
+
 ---
 
 ### public void AddUpgradeToLootPool(*string* pool)
