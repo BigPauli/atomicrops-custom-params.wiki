@@ -1,7 +1,7 @@
 WARNING: SOME OF THESE MAY NOT WORK OR BE IMPLEMENTED IN THE GAME
 
 ### Player Params
-#### Accessed by using "Player.ParamName"
+Accessed by using "Player.ParamName"
 - *float* Speed= 1f
 - *bool* IsFlying
 - *float* InvincibilityAfterHitDur= 2f
@@ -139,7 +139,7 @@ WARNING: SOME OF THESE MAY NOT WORK OR BE IMPLEMENTED IN THE GAME
 ---
 
 ### Farm Params
-#### Accessed by using "Farm.ParamName"
+Accessed by using "Farm.ParamName"
 - *float* GlobalCropGrowthMult
 - *float* GlobalCropGrowthMultNightHarvestMoon
 - *float* GlobalTreeGrowthMult
@@ -364,7 +364,7 @@ WARNING: SOME OF THESE MAY NOT WORK OR BE IMPLEMENTED IN THE GAME
 ---
 
 ### Game State Params
-#### Accessed by using "GameState.ParamName"
+Accessed by using "GameState.ParamName"
 - *float* DawnDuration= 15f
 - *float* DayDuration= 120f
 - *float* DuskDuration= 15f
@@ -383,7 +383,7 @@ WARNING: SOME OF THESE MAY NOT WORK OR BE IMPLEMENTED IN THE GAME
 ---
 
 ### Shop Params
-#### Accessed by using "Shop.ParamName"
+Accessed by using "Shop.ParamName"
 - *int* HeartCost= 10
 - *int* GunDurability= 1
 - *float* ChanceGunWontBreak
@@ -391,7 +391,7 @@ WARNING: SOME OF THESE MAY NOT WORK OR BE IMPLEMENTED IN THE GAME
 ---
 
 ### Years Params
-#### Accessed by using "Years.ParamName"
+Accessed by using "Years.ParamName"
 - *float* EnemyDifficulty
 - *bool* DoWeedEnemies
 - *int* SmallVegBulletsIdx
@@ -401,7 +401,7 @@ WARNING: SOME OF THESE MAY NOT WORK OR BE IMPLEMENTED IN THE GAME
 ---
 
 ### Meta Params
-#### Accessed by using "Meta.ParamName"
+Accessed by using "Meta.ParamName"
 - *bool* TractorBuyFullyCharged
 - *bool* TractorFindFullyCharged
 - *float* TractorWackerDistIncreasePercent
@@ -473,7 +473,7 @@ WARNING: SOME OF THESE MAY NOT WORK OR BE IMPLEMENTED IN THE GAME
 ---
 
 ### Dandelion Params
-#### Accessed by using "Dandelion.ParamName"
+Accessed by using "Dandelion.ParamName"
 - *bool* DoSlide
 - *bool* DoMaxVel= true
 - *float* MaxVel= 1f
