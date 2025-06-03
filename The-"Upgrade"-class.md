@@ -19,7 +19,7 @@ This is a mod/library that includes a custom "Upgrade" class that you can use in
 
 ### public void Upgrade.AddVanillaParam(*string* param, *bool* value)
 **""" Changes a boolean in-game parameter to the given value. See Vanilla Params for more information."""**
-- param - The path to the vanilla param that you want to change. List of all valid vanilla params in Vanilla Params.
+- param - The path to the vanilla param that you want to change. List of all valid vanilla params in [Vanilla Params](https://github.com/BigPauli/atomicrops-custom-params/wiki/Vanilla-Params).
 - value - The value that you want to set the vanilla param to.
 - EX: If you wanted to activate Polygamy, you would call myUpgrade.AddVanillaParam("Player.Polygamy", true);
 ---
@@ -28,7 +28,7 @@ This is a mod/library that includes a custom "Upgrade" class that you can use in
 **""" Adds a Custom Param to an item. Takes actions that the game will run upon the item being picked up and upon starting a new run """**
 - actionMethod - A user-defined method that must take no arguments. It will be called when the item is picked up and every time the game refreshes. This method can be used to define custom behavior elsewhere in the game's code through a patch.
 - cleanupMethod - A user-defined method that must take no arguments. It will be called when a new game starts and should undo what was done by the actionMethod.
-- More information and examples in Custom Params
+- More information and examples in [Custom Params](https://github.com/BigPauli/atomicrops-custom-params/wiki/Custom-Params)
 ---
 
 ### public void AddFriends(*Dictionary<string, int>* friends)
