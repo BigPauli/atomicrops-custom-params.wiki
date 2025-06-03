@@ -1,3 +1,5 @@
+WARNING: SOME OF THESE MAY NOT WORK OR BE IMPLEMENTED IN THE GAME
+
 ### Player Params
 #### Accessed by using "Player.ParamName"
 - *float* Speed= 1f
@@ -138,3 +140,352 @@
 
 ### Farm Params
 #### Accessed by using "Farm.ParamName"
+- *float* GlobalCropGrowthMult
+- *float* GlobalCropGrowthMultNightHarvestMoon
+- *float* GlobalTreeGrowthMult
+- *float* GlobalNonTreeGrowthMult
+- *float* GlobalCropEatDuration= 10f
+- *int* TillSoilQualty= 1
+- *float* CropDropSeedChanceAll= 0.25f
+- *float* WeedSeedDropChance= 0.01f
+- *float* WeedSeedTreeDropChance= 0.001f
+- *float* WeedFertDropChance= 0.05f
+- *float* WeedPickaxeDropChance= 0.01f
+- *float* WeedSproutDuration= 15f
+- *float* WeedGrowthPer
+- *float* WeedSpreadPer
+- *float* Season1Tier0Chance= 3f
+- *float* Season1Tier1Chance= 2f
+- *float* Season1Tier2Chance= 1f
+- *float* Season1Tier2ChanceLuckMult
+- *float* Season2Tier0Chance= 3f
+- *float* Season2Tier1Chance= 3f
+- *float* Season2Tier2Chance= 1f
+- *float* Season2Tier2ChanceLuckMult
+- *float* Season3Tier0Chance= 1f
+- *float* Season3Tier1Chance= 2f
+- *float* Season3Tier2Chance= 3f
+- *float* Season3Tier2ChanceLuckMult
+- *float* Season4Tier0Chance= 0.5f
+- *float* Season4Tier1Chance= 1.5f
+- *float* Season4Tier2Chance= 3f
+- *float* Season4Tier2ChanceLuckMult
+- *float* FallPumpkinDropChance= 0.05f
+- *float* SummerSunflowerDropChance= 0.05f
+- *float* FallPumpkinDropChance_classic= 0.05f
+- *float* SummerSunflowerDropChance_classic= 0.05f
+- *bool* DoTillDrop
+- *float* TillSeedDropChance= 0.05f
+- *float* TillSeedTreeDropChance= 0.002f
+- *float* TillFertDropChance= 1f
+- *float* TillPickaxeDropChance
+- *bool* DoSeedOnWater
+- *float* SeedOnWaterChance= 0.1f
+- *float* SeedOnWaterFertChance= 0.33f
+- *int* ChickenEggDropMin
+- *int* ChickenEggDropMax
+- *int* EggFertDrop
+- *int* EggSeedDrop
+- *float* EggChickenDrop
+- *int* MaxChickens= 20
+- *bool* BeeWatering
+- *bool* DoDailyScroll
+- *float* MoleExtraFertDrop
+- *float* DoAdjBonusFertChance
+- *float* DoAdjBonusHealthChance
+- *float* DoAdjBonusHealthPieceChance
+- *bool* DoAdjBonusMissile
+- *float* AdjBonusMissileDist= 10f
+- *float* DoAdjBonusSeedChance
+- *float* DoAdjBonusRoseChance
+- *bool* DoAdjShield
+- *bool* DoHarvestShield
+- *float* ShieldRadius= 1.5f
+- *bool* SowShield
+- *bool* TillShield
+- *bool* WaterShield
+- *bool* WeedShield
+- *bool* HarvestMissile
+- *bool* SowMissile
+- *bool* TillMissile
+- *bool* WaterMissile
+- *bool* WeedMissile
+- *int* MissilesOnMerge
+- *bool* DoCropToCrust
+- *int* CropToCrustMax= 2
+- *float* CropToCrustFreq= 10f
+- *bool* DoBubbleShield
+- *float* BubbleShieldTimeForWatering= 1f
+- *float* BubbleShieldTimeForPickup= 0.33f
+- *float* BubbleShieldTimeMax= 1.5f
+- *bool* DoWaterZap
+- *bool* DoRootFighter
+- *float* RootFighterDuration= 10f
+- *float* RootFighterAttackSpeed= 1f
+- *bool* DoSowBlastCharge
+- *bool* DoWeedExplosion
+- *int* WeedExplosionDamage= 120
+- *float* WeedExplosionRadius= 1.2f
+- *bool* DoSoilBlocker
+- *float* SoilBlockerDuration= 20f
+- *bool* DoWeedTime
+- *float* WeedTimeFromCutting= 0.5f
+- *float* WeedTimeFromPickup= 0.25f
+- *float* WeedTimeMax= 3f
+- *bool* DoWeedStep
+- *bool* DoWeedHarvesting
+- *bool* DoCutWeedsOnEnemyKill
+- *bool* DoFlowerOnEnemyKill
+- *bool* DoSoilTrail
+- *int* SoilTrailSegmentDur= 40
+- *int* SoilTrailPickupDur= 20
+- *float* BoostPointOnKillChance
+- *bool* DoBoostWater
+- *int* ComboPointsForBoost= 5
+- *float* ComboDecay= 3f
+- *float* EnergizedDuration= 3f
+- *float* EnergizedAddPerCombo= 1f
+- *float* BoostWorkMult= 0.5f
+- *bool* DoBoostOnTractor
+- *bool* HarvestSickle
+- *bool* SowSickle
+- *bool* TillSickle
+- *bool* WaterSickle
+- *bool* NoMergeFertReq
+- *float* LootGoblinSpawnRate= 0.2f
+- *float* DailySeedGoblinSpawnChancePerLevel= 0.25f
+- *bool* DoBeesonWhisperer
+- *bool* DoInstantRose
+- *bool* DoInstantHeartBeet
+- *bool* DoInstantCarrot
+- *bool* DoInstantBroc
+- *bool* DoInstantPineapple
+- *bool* DoWellMush
+- *bool* DoDailyTree
+- *bool* DoDailyUpgrade
+- *float* AddTimeOnRoseHarvest
+- *float* AddTimeOnHearBeetHarvest
+- *float* AddTimeOnSow
+- *float* AddTimeOnWeedHarvest
+- *float* FireWhenWaterNeeded
+- *bool* DoFireWhenWaterNeededGrowthBoost
+- *bool* CropsDontNeedWater
+- *bool* DoNightMoles
+- *float* MoleMaxPercent
+- *float* MoleSpawnRatePercent
+- *bool* DoInfinitFert
+- *float* HunterWaspsCount
+- *float* HunterWaspsRate= 10f
+- *float* MilkChanceEvery20Seconds
+- *float* CowSpeedPer
+- *int* CowWaterCapacityAdd
+- *bool* ToughHideCowBulletBlock
+- *float* PigTruffleChance
+- *bool* PigsMoistSoil
+- *float* FlyingPigSpeedMult
+- *bool* BeesFlowers
+- *float* ChickenFlowers
+- *bool* PigTurrets
+- *bool* CowTurrets
+- *bool* FlowersOnSoil
+- *bool* NoWeedsOnSoil
+- *bool* OldWeedsToFlowers
+- *float* WeedDropOregano
+- *bool* DoPowerSowTundra
+- *bool* DoPowerSowPlains
+- *bool* DoPowerSowJungle
+- *bool* DoPowerSowDesert
+- *bool* DoPowerSowCrow
+- *int* PowerSowMaxLength= 4
+- *float* PowerSowGainSeedChancePerPlot
+- *float* PowerSowGainSeedBonusChance
+- *float* PowerSowFruitBaseChance
+- *float* PowerSowFruitBonusChanceLength
+- *bool* PowerSowTill
+- *bool* PowerSowTillMoist
+- *bool* PowerSowCutWeed
+- *float* PowerSowAgeGardenBed
+- *float* PowerSowAgeGardenBedPerLength
+- *float* PowerSownCropRandSeedDropChance
+- *int* PowerSowFertPerLength
+- *int* TundraSeedReplenish
+- *int* PlainsSeedReplenish
+- *int* JungleSeedReplenish
+- *int* DesertSeedReplenish
+- *int* CornSeedReplenish
+- *bool* DoTundraPowerSowSmiteDamage
+- *bool* DoPlainsPowerSowSmiteDamage
+- *bool* DoJunglePowerSowSmiteDamage
+- *bool* DoDesertPowerSowSmiteDamage
+- *bool* DoCrowPowerSowSmiteDamage
+- *float* GardenBedValuePer
+- *float* GardenBedValuePerTundra
+- *float* GardenBedValuePerPlains
+- *float* GardenBedValuePerJungle
+- *float* GardenBedValuePerDesert
+- *bool* BedNoMergeFertReqTundra
+- *bool* BedNoMergeFertReqPlains
+- *bool* BedNoMergeFertReqJungle
+- *bool* BedNoMergeFertReqDesert
+- *bool* BedNoMergeFertReqCorn
+- *bool* BedNoMergeFertReqRice
+- *bool* BedNoMergeFertReqTomato
+- *float* WaterBedChanceTundra
+- *float* WaterBedChancePlains
+- *float* WaterBedChanceJungle
+- *float* WaterBedChanceDesert
+- *float* WaterBedChanceAll
+- *float* BedRandSeedDropChanceTundra
+- *float* BedRandSeedDropChancePlains
+- *float* BedRandSeedDropChanceJungle
+- *float* BedRandSeedDropChanceDesert
+- *bool* SustainableBedTundra
+- *bool* SustainableBedPlains
+- *bool* SustainableBedJungle
+- *bool* SustainableBedDesert
+- *bool* SustainableBedCorn
+- *bool* SustainableBedRice
+- *bool* SustainableBedTomato
+- *bool* DoTreeBirds
+- *bool* DoFastFruit
+- *float* AgeToYieldPer
+- *float* MaxFruitPer
+- *bool* DoTreeOnCrust
+- *float* LargeInstantMatPerTundra
+- *float* LargeInstantMatPerJungle
+- *float* LargeInstantMatPerPlains
+- *int* FertOnMergeInBedTundra
+- *int* FertOnMergeInBedPlains
+- *int* FertOnMergeInBedJungle
+- *int* FertOnMergeInBedDesert
+- *int* FertOnMergeInBedAny
+- *float* PowerSowValIncreasePerLine
+
+---
+
+### Game State Params
+#### Accessed by using "GameState.ParamName"
+- *float* DawnDuration= 15f
+- *float* DayDuration= 120f
+- *float* DuskDuration= 15f
+- *float* NightDuration= 60f
+- *float* NightWaveDuration= 30f
+- *float* FinalNightWaveDuration= 40f
+- *float* BloodMoonNightWaveDuration= 40f
+- *float* BloodMoonFinalNightWaveDuration= 40f
+- *bool* SkipFirstNightWave
+- *float* DayProgressMultTundra= 1f
+- *float* DayProgressMultPlains= 1f
+- *float* DayProgressMultJungle= 1f
+- *float* DayProgressMultDesert= 1f
+- *float* DayProgressMultFarm= 1f
+
+---
+
+### Shop Params
+#### Accessed by using "Shop.ParamName"
+- *int* HeartCost= 10
+- *int* GunDurability= 1
+- *float* ChanceGunWontBreak
+
+---
+
+### Years Params
+#### Accessed by using "Years.ParamName"
+- *float* EnemyDifficulty
+- *bool* DoWeedEnemies
+- *int* SmallVegBulletsIdx
+- *int* DemonVegWalkerSpawnerDefIdx
+- *float* AmbientSmallVegFlier
+
+---
+
+### Meta Params
+#### Accessed by using "Meta.ParamName"
+- *bool* TractorBuyFullyCharged
+- *bool* TractorFindFullyCharged
+- *float* TractorWackerDistIncreasePercent
+- *float* TractorWackerSpeedIncrease
+- *float* TractorWackerWidthIncrease
+- *float* TractorSprinklerDurIncrease
+- *float* TractorSprinklerRadiusIncrease
+- *float* TractorWoodChipperRadiusIncrease
+- *float* TractorCooldownMultOneAdded
+- *float* ScrollWaterAllIncreaseDuration
+- *bool* ScrollFertilizerAdditionalFertilizer
+- *bool* ScrollSowAllDoRareDrops
+- *float* ScrollSowAllRosePumpkinChance= 0.05f
+- *float* ScrollSowAllRareTierChance= 0.2f
+- *int* ScrollEarthquakeLesserAdditionalCrustBreak
+- *int* ScrollEarthquakeAdditionalCrustBreak
+- *float* ScrollInShopChance
+- *float* BossScrollDropChance
+- *int* TimeCapSummerHeartPieces
+- *bool* TimeCapRandomUpgradeFall
+- *bool* TimeCapRandomFarmAnimalWinter
+- *bool* TimeCapRandomUpgradeAtomic
+- *int* TimeCapFertPerSeasonCleared
+- *int* TimeCapSeedPerSeasonCleared
+- *int* StartingPickaxes
+- *int* SageStartingFarmStat
+- *int* SageStartingFightStat
+- *bool* UnlockMushTime
+- *bool* UnlockMushFert
+- *bool* UnlockMushBer
+- *bool* UnlockMushRecharge
+- *int* AdditionalMushroomsPerLevel
+- *float* MushAdditionalTime
+- *bool* MushBridges
+- *bool* BossDropCopia
+- *bool* IncreaseFestivalCopiaDrop
+- *float* DefaultGunAccuracy
+- *float* DefaultGunRateOfFire
+- *float* DefaultGunBulletSpeed
+- *float* DefaultGunRange
+- *float* DefaultGunCrit
+- *bool* AddModDefaultGunAccuracy
+- *bool* AddModDefaultGunRateOfFire
+- *bool* AddModDefaultGunBulletSpeed
+- *bool* AddModDefaultGunRange
+- *bool* AddModDefaultGunCrit
+- *float* HeartBeetGrowthSpeed
+- *float* RoseGrowthSpeed
+- *bool* SquirrelGunStartMod
+- *bool* ButcherKnifeStartMod
+- *float* ChanceForgunToStartWithMod
+- *bool* BossEveryNight
+- *float* AllEnemyHealthPercent
+- *bool* OnlyLargeHeartBeatsHeal
+- *float* IncreaseHunterEnemies
+- *float* HunterFreqMult
+- *float* IncreaseAmbientEnemies
+- *bool* DoRandomBiomeEnemiesInFarmArea
+- *float* DailyPodChance
+- *float* TunnelerTractorExtraCrustBreakChance
+- *bool* TunnelerTractorTillSoil
+- *int* WackerTractorDamagePerSecond
+- *int* HeartBeetFertReqAddSmall
+- *int* HeartBeetFertReqAddLarge
+- *bool* TillStarterSoil
+- *bool* IsCrow
+- *bool* IsClassicMode
+
+---
+
+### Dandelion Params
+#### Accessed by using "Dandelion.ParamName"
+- *bool* DoSlide
+- *bool* DoMaxVel= true
+- *float* MaxVel= 1f
+- *float* MoveSpeed= 0.05f
+- *float* Damp= 0.95f
+- *float* BounceStr= 1f
+- *float* GunKickback= 100f
+- *int* ClipSize= 1
+- *float* ReloadSpeed= 3f
+- *int* BaseLittleDamage
+- *int* BaseDashDamage
+- *float* LittleOneSpeed= 0.5f
+- *float* LittleOneMoveRange= 4f
+- *float* LittleOneDamageRange= 1f
+- *bool* DoLittleOneInstantFollow
