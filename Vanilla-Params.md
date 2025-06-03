@@ -1,0 +1,140 @@
+### Player Params
+#### Accessed by using "Player.ParamName"
+- *float* Speed= 1f
+- *bool* IsFlying
+- *float* InvincibilityAfterHitDur= 2f
+- *int* StartingHealth= 4
+- *float* TimeScale= 1f
+- *float* SpeedMultExhaustable
+- *float* StaminaMax= 1f
+- *float* StaminaSpeedMultPenalty= -0.1f
+- *int* WaterCapacity
+- *float* BreakCrustWorkDuration= 1f
+- *float* CutWeedWorkDuration= 1f
+- *float* ExtraWeedPerWork
+- *float* FarmRange= 3.5f
+- *float* HoeWorkDuration= 1f
+- *int* ExtraTillsPerWork
+- *float* PlantWorkDuration= 1f
+- *float* TreeWorkDuration= 3f
+- *float* WateringWorkDuration= 1f
+- *float* RateOfFireMult= 0.1f
+- *float* TurretWork= 2f
+- *bool* Polygamy
+- *int* PlayerActionClipCapacityAddition
+- *float* RechargeOnEnemyKilled
+- *float* RechargeOnForageable
+- *float* RechargeOnFert
+- *float* RechargeAllOnDamageTaken
+- *float* LootMagnetDist= 4f
+- *float* LootMagnetStr
+- *float* ChanceForThornOnHarvest= -1E-05f
+- *float* SpeedMultOnSoil
+- *int* OneUseItemMaxCount= 1
+- *int* ActionItemMaxCount= 1
+- *bool* RunToTill
+- *bool* FarmJitsuOnKill
+- *bool* DoByproductAutoRegen
+- *float* ByproductAutoRegenRate= 4f
+- *int* ByproductAutoRegenAmount= 1
+- *bool* DoDoubleWater
+- *int* OrbitalBlockers
+- *int* OrbitalDamagers
+- *bool* GrowthAura
+- *int* MoveSpeedStat
+- *float* MoveSpeedMultWhenShootingOneAdded
+- *float* EnemyBulletSpeedMultOneAdded
+- *float* FarmAnimalSpeedMult
+- *bool* DoGopherIndicator
+- *float* BiomeDamageTundra
+- *float* BiomeDamagePlains
+- *float* BiomeDamageJungle
+- *float* BiomeDamageDesert
+- *bool* DoHorse
+- *bool* DoHorseAlwaysOn
+- *float* LookDistMult= 1f
+- *float* FarmAnimalFertDropChancePerSec
+- *float* DropSeedOnCritChance
+- *bool* DropFertOnCrit
+- *bool* DoScytheBulletAdd
+- *float* ScytheBulletAddCooldown= 6f
+- *bool* DoMissileBulletAdd
+- *float* MissileBulletAddCooldown= 6f
+- *bool* DoBulletAddButcher
+- *float* BulletAddButcherCooldown= 6f
+- *bool* DoBulletAddSquirrel
+- *float* BulletAddSquirrelCooldown= 6f
+- *float* BoostDamagePercentIncrease
+- *float* BoostSpeedPercentIncrease
+- *float* MissileSpeed= 2f
+- *float* MissileRadius= 0.8f
+- *float* MissileHomingStr
+- *int* MissileDamage= 200
+- *float* DroneRiflerRateOfFire= 2f
+- *float* DroneRiflerRange= 4f
+- *float* DroneRiflerKnockback= 0.5f
+- *float* DroneRiflerBulletSize= 1f
+- *int* DroneRiflerDamage= 100
+- *float* TurretBasicDamage= 25f
+- *float* TurretBasicRateOfFire= 0.6f
+- *float* TurretBasicKnockback= 0.5f
+- *float* TurretBasicRange= 5f
+- *float* TurretBasicBulletSize= 1f
+- *bool* TurretSprinkler
+- *bool* TurretGrowthAura
+- *float* ScarecrowPushRange= 1.3f
+- *float* ScarecrowKnockback= 4f
+- *float* ScarecrowRate= 2f
+- *int* ScarecrowDamage
+- *int* ScarecrowFertDropOnHit
+- *bool* DoScarecrowFertPickup
+- *bool* DoScarecrowBoost
+- *bool* DoScarecrowPumpkins
+- *bool* DoTurretsOnCrust
+- *bool* DoRoachKiller
+- *float* MushBerserkTime= 10f
+- *float* MushBerserkDamagePercentIncrease= 2f
+- *float* MushBerserkMovePerIncrease= 0.2f
+- *float* MushFertTime= 10f
+- *float* MushFertDropPerHealth= 0.03f
+- *float* MushSpeedTime= 10f
+- *float* MushSpeedPerIncrease= 0.6f
+- *float* MushDayTimeAdd= 15f
+- *int* FertilizerOnDamageTaken
+- *int* FlowersOnDamagedTaken
+- *float* HeartBeetOnDamageChance
+- *float* TractorRechargeMult
+- *bool* AllowTractorUseWithoutCharge
+- *float* DamageChanceOnTractorUse
+- *float* BarkSkin
+- *float* Luck
+- *float* HomingPigeon
+- *float* TractorJumpStart
+- *float* ZapDamagePercent= 0.25f
+- *bool* BoostFriendsOnDamage
+- *bool* DoFriendBoostOnEnergized
+- *bool* DoFriendBoostOnScroll
+- *bool* DoFriendBoostOnTractor
+- *bool* DoBoostOnEnemyKill
+- *bool* DoPetToBoost
+- *bool* DoLowHealthAlwaysEnergized
+- *bool* DoLowHealthAlwaysBoostFriends
+- *float* LowHealthAlwaysBoostFriendsFreq= 10f
+- *bool* DoShootWhenFertGathered
+- *float* TractorCooldownMult= 1f
+- *float* TillMoistSoilChance
+- *float* MotivatorTractorInvinceDur= 2f
+- *float* WoodChipperBonusFertPerEnemyPercent
+- *int* WoodChipperBonusFertPerKill
+- *int* ConvertAllDroppedSeeds
+- *float* ChanceToHealInMorning
+- *int* ChanceToHealInMorningChecks
+- *bool* DoSoulReaper
+- *bool* DoHealthDecay
+- *bool* DoTractorChargeHealthDecay
+- *float* DeervilCurse
+
+---
+
+### Farm Params
+#### Accessed by using "Farm.ParamName"
