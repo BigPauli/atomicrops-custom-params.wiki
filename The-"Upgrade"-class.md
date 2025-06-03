@@ -11,7 +11,7 @@ This is a mod/library that includes a custom "Upgrade" class that you can use in
 
 ### public void Upgrade.AddVanillaParam(*string* param, *float* value, *string* operation)
 **""" Changes an in-game parameter to the given value. See Vanilla Params for more information."""**
-- param - The path to the vanilla param that you want to change. List of all valid vanilla params in Vanilla Params.
+- param - The path to the vanilla param that you want to change. List of all valid vanilla params in [Vanilla Params](https://github.com/BigPauli/atomicrops-custom-params/wiki/Vanilla-Params).
 - value - The value that you want to apply to the vanilla param.
 - operation - The operation with which you will apply the value to the vanilla param. Accepted values are "Add", "Multiply", and "Set".
 - EX: If you wanted to increase the Player's Movement Speed by 1, you would call myUpgrade.AddVanillaParam("Player.Speed", 1.0f, "Add");
