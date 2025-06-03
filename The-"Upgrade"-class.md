@@ -1,4 +1,5 @@
 This is a mod/library that includes a custom "Upgrade" class that you can use in your mod to create your own custom item and add it to any item pool of your choice.
+
 ---
 
 ### Upgrade(*string name*, *string* description, *string* imageFilePath)
