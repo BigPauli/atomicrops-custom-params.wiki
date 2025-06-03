@@ -47,5 +47,5 @@ This is a mod/library that includes a custom "Upgrade" class that you can use in
 ### public void AddUpgradeToLootPool(*string* pool)
 **""" Adds the item to the game in the desired loot pool """**
 - pool - The loot pool the item will be added to. Accepted values are: Main, Special, GoldenChest (This means Pupa Pods), DeerShop, Crow, CrowOregano, PowerSow, GardenBed, TreeUpgrades, and CrowCropLeveling.
-#### THIS MUST BE CALLED LAST
+THIS MUST BE CALLED LAST
 ---
