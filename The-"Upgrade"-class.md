@@ -2,11 +2,12 @@ This is a mod/library that includes a custom "Upgrade" class that you can use in
 
 ---
 
-### Upgrade(*string name*, *string* description, *string* imageFilePath)
+### Upgrade(*string name*, *string* description, *string* imageFilePath, *Assembly* callingAssembly)
 **""" Creates an upgrade object with the given name, description, and imageFilePath"""**
 - name - the name of your item
 - description - the description that will appear when you hover over your item
 - imageFilePath - the file path of the PNG that will represent your item. Put this PNG in the same directory as your mod's DLL
+- callingAssembly - the assembly that the item is being created from. This should almost always be "Assembly.GetExecutingAssembly()"
 ---
 
 ### public void Upgrade.AddVanillaParam(*string* param, *float* value, *string* operation)
