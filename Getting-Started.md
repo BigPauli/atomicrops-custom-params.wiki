@@ -4,6 +4,7 @@ With this library, you can make simple items with very little programming experi
 - The IDE of your choice. I recommend [Visual Studio Code](https://code.visualstudio.com/download). You will need to install the .NET Install Tool and C# extensions. This can be done using the bottom icon in the top left of the VSCode window.
 - [.NET](https://dotnet.microsoft.com/en-us/download) 
 - [Thunderstore Mod Manager](https://www.overwolf.com/app/thunderstore-thunderstore_mod_manager?utm_source=x&utm_medium=cpc&utm_campaign=22456853400&utm_term=&utm_content=&gsc=1&gad_source=1&gad_campaignid=22456857012&gbraid=0AAAAAo2wV3IXhw30MO4yJzsznmw1UUQyd&gclid=CjwKCAjw9uPCBhATEiwABHN9K1V5WQkJPvaaKnGGcsnN0V2I9u4mR-mOb_6IgnZd9yX4y9MyukWhcBoCbv8QAvD_BwE)
+- [dnSpy](https://github.com/dnSpy/dnSpy/releases) (Optional). Allows you to view a decompiled version of the game's code. Download this if you are interested in creating more advanced items that use Custom Params.
 
 ### Setting up a project
 1. Copy the example project from the Github Repo. You can do this by going to [DownGit](https://downgit.evecalm.com/#/home) and pasting in https://github.com/BigPauli/atomicrops-custom-params/tree/main/example_item/CustomParamTest_Necrootmancy
